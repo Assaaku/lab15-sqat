@@ -72,4 +72,18 @@ class CalculatorTest {
         assertEquals(0, calc.divide(0, 5));
     }
 
+    @Test
+    void percentBasic() {
+        assertEquals(25.0, calc.percentOf(1, 4), 0.001);
+    }
+
+    @Test
+    void percentZeroDenominator() {
+        assertEquals(0.0, calc.percentOf(5, 0), 0.001);
+    }
+
+    @Test
+    void percentZeroNumerator() {
+        assertEquals(0.0, calc.percentOf(0, 5), 0.001);
+    }
 }

@@ -1,0 +1,11 @@
+Refreshing checks status every 10 seconds. Press Ctrl+C to quit.
+
+build	pending	0	https://github.com/Assaaku/lab15-sqat/actions/runs/50622995835/job/156204626192	
+Refreshing checks status every 10 seconds. Press Ctrl+C to quit.
+
+build	pending	0	https://github.com/Assaaku/lab15-sqat/actions/runs/50623019437/job/156204701728	
+Refreshing checks status every 10 seconds. Press Ctrl+C to quit.
+
+build	pending	0	https://github.com/Assaaku/lab15-sqat/actions/runs/50623019437/job/156204701728	
+build	fail	17s	https://github.com/Assaaku/lab15-sqat/actions/runs/50623019437/job/156204701728	
+build	fail	17s	https://github.com/Assaaku/lab15-sqat/actions/runs/50623019437/job/156204701728	
