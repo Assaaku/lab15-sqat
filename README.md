@@ -44,7 +44,7 @@ Calculator класст үржүүлэх болон бүхэл тоогоор х
 |---|---:|---|
 | Starter | 4 | PASS |
 | Multiply, divide | 10 | PASS |
-| Review-ийн дараах тест | 11 | PASS |
+| AI review-ийн дараах тест | 11 | PASS |
 
 PR #1 нь CI шалгалтыг амжилттай давж main branch-д
 нэгтгэгдсэн.
@@ -53,19 +53,35 @@ PR #1 нь CI шалгалтыг амжилттай давж main branch-д
 
 ## 3. Code review
 
-AI-ийн тусламжтайгаар код болон тестүүдэд review хийсэн.
+review-checklist.md-ийн Tests болон Correctness
+чиглэлээр PR #1-ийн өөрчлөлтийг шалгав.
 
-| Олдвор | Чиглэл | Шийдвэр |
-|---|---|---|
-| Exception-ийн мессеж шалгаагүй | Tests | Assertion нэмсэн |
-| Хүртвэр 0 байх тест дутуу | Correctness / Tests | Нэмэлт тест бичсэн |
-| Integer overflow | Correctness | Одоогийн шаардлагын хүрээнд өөрчлөөгүй |
+Анх AI-ийн тусламжтайгаар илрүүлсэн олдворуудыг
+багшийн feedback-ийн дараа GitHub дээр inline
+сэтгэгдэл хэлбэрээр баримтжуулж, тус бүрд хариулсан.
 
-AI-ийн саналын дагуу тестүүдийг сайжруулсан боловч
-GitHub дээрх inline review болон нэг цагийн завсарлагын
-шаардлага бүрэн хангагдаагүй.
+| № | Олдвор | Checklist чиглэл | Шийдвэр |
+|---|---|---|---|
+| 1 | Exception-ийн мессежийг анхны тестээр шалгаагүй | Tests | divideByZeroThrows тестэд мессежийн assertion нэмсэн |
+| 2 | Хүртвэр 0 байх нөхцөл анхны тестэд дутуу байсан | Correctness / Tests | divideZeroNumerator тест нэмсэн |
 
-[AI review](review-ai.md)
+Хоёр олдворыг 5b17942 commit-д хэрэгжүүлсэн бөгөөд
+засварын дараа нийт 11 тест амжилттай болсон.
+
+Integer overflow-ийн талаар AI нэмэлт санал гаргасан ч
+одоогийн спецификацид тусгай шаардлага байхгүй тул
+хэрэгжүүлэлтийг өөрчлөөгүй.
+
+Inline review болон хариултуудыг анхны merge-ээс
+хойш, багшийн feedback-ийн дагуу нэмсэн.
+Анхны merge-ээс өмнөх нэг цагийн self-review
+завсарлагын шаардлага хангагдаагүй.
+
+- [PR #1 — Inline review](https://github.com/Assaaku/lab15-sqat/pull/1/files)
+- [Review сэтгэгдэл болон хариултууд](results/pr1-review.txt)
+- [Review checklist](review-checklist.md)
+- [AI review-ийн анхны тэмдэглэл](review-ai.md)
+- [Засварын дараах тестийн үр дүн](results/mvn-verify-pr1-review.txt)
 
 ## 4. PR #2 — CI чанарын хаалгууд
 
